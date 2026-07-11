@@ -1,0 +1,150 @@
+.root, .home-root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-background-color: linear-gradient(to bottom right, #f4fbff, #eef7f3);
+}
+
+.form-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #153243;
+}
+
+.app-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #58717f;
+}
+
+.section-label {
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #153243;
+}
+
+.dashboard-card, .composer-box {
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+    -fx-background-radius: 18;
+    -fx-border-color: #dbeaf0;
+    -fx-border-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(21, 50, 67, 0.10), 18, 0.18, 0, 6);
+}
+
+.primary-button {
+    -fx-background-color: #1f7a8c;
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+    -fx-background-radius: 12;
+    -fx-padding: 10 16 10 16;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #176879;
+}
+
+.secondary-button {
+    -fx-background-color: #eaf4f7;
+    -fx-text-fill: #1f5f6e;
+    -fx-font-weight: 600;
+    -fx-background-radius: 12;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #d8edf2;
+}
+
+.error-label {
+    -fx-text-fill: #b24545;
+    -fx-font-size: 12px;
+}
+
+.list-view, .text-area, .combo-box, .text-field, .date-picker {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #d8e6eb;
+    -fx-background-color: white;
+}
+
+.messages-list {
+    -fx-background-color: #f7fbfd;
+    -fx-border-color: #d8e6eb;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 8;
+}
+
+.messages-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 2 4 2 4;
+}
+
+.message-row {
+    -fx-background-color: transparent;
+}
+
+.message-bubble-mine {
+    -fx-background-color: #d9f2ec;
+    -fx-background-radius: 18 18 4 18;
+    -fx-border-color: #bce1d8;
+    -fx-border-radius: 18 18 4 18;
+}
+
+.message-bubble-other {
+    -fx-background-color: white;
+    -fx-background-radius: 18 18 18 4;
+    -fx-border-color: #dbeaf0;
+    -fx-border-radius: 18 18 18 4;
+}
+
+.message-sender {
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #55717d;
+}
+
+.message-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #1d3340;
+}
+
+.attachment-box {
+    -fx-background-color: rgba(255, 255, 255, 0.78);
+    -fx-background-radius: 12;
+    -fx-border-color: #d8e6eb;
+    -fx-border-radius: 12;
+    -fx-padding: 8;
+}
+
+.attachment-name {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #315464;
+}
+
+.attachment-button {
+    -fx-background-color: #f0f7fa;
+    -fx-text-fill: #245565;
+    -fx-font-weight: 600;
+    -fx-background-radius: 10;
+    -fx-alignment: center-left;
+    -fx-cursor: hand;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.tab {
+    -fx-background-radius: 12 12 0 0;
+    -fx-padding: 8 18 8 18;
+}
+
+.stable-combo-box {
+    -fx-pref-width: 340px;
+    -fx-max-width: 340px;
+}
+
+.stable-combo-box .list-cell {
+    -fx-text-overrun: ellipsis;
+}

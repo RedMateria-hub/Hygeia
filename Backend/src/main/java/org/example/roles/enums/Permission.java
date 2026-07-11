@@ -1,0 +1,27 @@
+package org.example.roles.enums;
+
+public enum Permission {
+    VIEW_AGENCY,
+    UPDATE_AGENCY,
+
+    VIEW_CLIENTS,
+    ADD_CLIENTS,
+    UPDATE_CLIENTS,
+    REMOVE_CLIENTS,
+
+    VIEW_EMPLOYEES,
+    ADD_EMPLOYEES,
+    UPDATE_EMPLOYEES,
+    REMOVE_EMPLOYEES,
+
+    VIEW_SHIFTS,
+    CREATE_SHIFTS,
+    UPDATE_SHIFTS,
+    DELETE_SHIFTS,
+
+    VIEW_CONVERSATIONS,
+    SEND_MESSAGES,
+
+    MANAGE_ADMINS,
+    MANAGE_ROLES
+}
